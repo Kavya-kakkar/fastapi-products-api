@@ -149,7 +149,7 @@ This API uses **cursor-based pagination**, which is more efficient than offset p
 
 This project can be deployed on:
 
-* Render
+* Render[https://fastapi-products-api.onrender.com/docs]
 * Railway
 * Docker (recommended for production)
 
